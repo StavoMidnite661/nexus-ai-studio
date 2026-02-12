@@ -44,72 +44,72 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: #0a0a0f;
+  --radius: 0.75rem;
+  --background: #050508;
   --foreground: oklch(0.985 0 0);
-  --card: rgba(15, 15, 25, 0.8);
+  --card: rgba(10, 10, 20, 0.8);
   --card-foreground: oklch(0.985 0 0);
-  --popover: rgba(15, 15, 25, 0.95);
+  --popover: rgba(10, 10, 20, 0.95);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: #8b5cf6;
+  --primary: #a855f7;
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: rgba(139, 92, 246, 0.1);
+  --secondary: rgba(168, 85, 247, 0.1);
   --secondary-foreground: oklch(0.985 0 0);
-  --muted: rgba(139, 92, 246, 0.05);
+  --muted: rgba(168, 85, 247, 0.05);
   --muted-foreground: oklch(0.708 0 0);
   --accent: rgba(34, 211, 238, 0.1);
   --accent-foreground: #22d3ee;
   --destructive: oklch(0.704 0.191 22.216);
-  --border: rgba(139, 92, 246, 0.2);
-  --input: rgba(139, 92, 246, 0.15);
-  --ring: #8b5cf6;
-  --chart-1: #8b5cf6;
+  --border: rgba(168, 85, 247, 0.2);
+  --input: rgba(168, 85, 247, 0.15);
+  --ring: #a855f7;
+  --chart-1: #a855f7;
   --chart-2: #22d3ee;
   --chart-3: #f472b6;
   --chart-4: #34d399;
   --chart-5: #fbbf24;
-  --sidebar: rgba(10, 10, 15, 0.95);
+  --sidebar: rgba(5, 5, 8, 0.95);
   --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: #8b5cf6;
+  --sidebar-primary: #a855f7;
   --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: rgba(139, 92, 246, 0.1);
+  --sidebar-accent: rgba(168, 85, 247, 0.1);
   --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: rgba(139, 92, 246, 0.2);
-  --sidebar-ring: #8b5cf6;
+  --sidebar-border: rgba(168, 85, 247, 0.2);
+  --sidebar-ring: #a855f7;
 }
 
 .dark {
-  --background: #0a0a0f;
+  --background: #050508;
   --foreground: oklch(0.985 0 0);
-  --card: rgba(15, 15, 25, 0.8);
+  --card: rgba(10, 10, 20, 0.8);
   --card-foreground: oklch(0.985 0 0);
-  --popover: rgba(15, 15, 25, 0.95);
+  --popover: rgba(10, 10, 20, 0.95);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: #8b5cf6;
+  --primary: #a855f7;
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: rgba(139, 92, 246, 0.1);
+  --secondary: rgba(168, 85, 247, 0.1);
   --secondary-foreground: oklch(0.985 0 0);
-  --muted: rgba(139, 92, 246, 0.05);
+  --muted: rgba(168, 85, 247, 0.05);
   --muted-foreground: oklch(0.708 0 0);
   --accent: rgba(34, 211, 238, 0.1);
   --accent-foreground: #22d3ee;
   --destructive: oklch(0.704 0.191 22.216);
-  --border: rgba(139, 92, 246, 0.2);
-  --input: rgba(139, 92, 246, 0.15);
-  --ring: #8b5cf6;
-  --chart-1: #8b5cf6;
+  --border: rgba(168, 85, 247, 0.2);
+  --input: rgba(168, 85, 247, 0.15);
+  --ring: #a855f7;
+  --chart-1: #a855f7;
   --chart-2: #22d3ee;
   --chart-3: #f472b6;
   --chart-4: #34d399;
   --chart-5: #fbbf24;
-  --sidebar: rgba(10, 10, 15, 0.95);
+  --sidebar: rgba(5, 5, 8, 0.95);
   --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: #8b5cf6;
+  --sidebar-primary: #a855f7;
   --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: rgba(139, 92, 246, 0.1);
+  --sidebar-accent: rgba(168, 85, 247, 0.1);
   --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: rgba(139, 92, 246, 0.2);
-  --sidebar-ring: #8b5cf6;
+  --sidebar-border: rgba(168, 85, 247, 0.2);
+  --sidebar-ring: #a855f7;
 }
 
 @layer base {
@@ -121,64 +121,136 @@
   }
 }
 
-/* Custom scrollbar */
+/* ==================== CUSTOM SCROLLBAR ==================== */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(139, 92, 246, 0.05);
-  border-radius: 4px;
+  background: rgba(168, 85, 247, 0.05);
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(139, 92, 246, 0.3);
-  border-radius: 4px;
+  background: linear-gradient(180deg, #a855f7, #22d3ee);
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(139, 92, 246, 0.5);
+  background: linear-gradient(180deg, #c084fc, #67e8f9);
 }
 
-/* Glassmorphism card */
+/* ==================== GLASSMORPHISM ==================== */
 .glass-card {
-  background: rgba(15, 15, 25, 0.6);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(139, 92, 246, 0.15);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  background: rgba(10, 10, 25, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(168, 85, 247, 0.12);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
-/* Glowing effects */
+.glass-card-dark {
+  background: rgba(5, 5, 15, 0.85);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(168, 85, 247, 0.08);
+}
+
+/* ==================== NEON GLOW EFFECTS ==================== */
 .glow-purple {
-  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 0 0 40px rgba(139, 92, 246, 0.1);
+  box-shadow: 
+    0 0 15px rgba(168, 85, 247, 0.4),
+    0 0 30px rgba(168, 85, 247, 0.2),
+    0 0 45px rgba(168, 85, 247, 0.1);
 }
 
 .glow-cyan {
-  box-shadow: 0 0 20px rgba(34, 211, 238, 0.3), 0 0 40px rgba(34, 211, 238, 0.1);
+  box-shadow: 
+    0 0 15px rgba(34, 211, 238, 0.4),
+    0 0 30px rgba(34, 211, 238, 0.2),
+    0 0 45px rgba(34, 211, 238, 0.1);
+}
+
+.glow-pink {
+  box-shadow: 
+    0 0 15px rgba(244, 114, 182, 0.4),
+    0 0 30px rgba(244, 114, 182, 0.2),
+    0 0 45px rgba(244, 114, 182, 0.1);
+}
+
+.glow-green {
+  box-shadow: 
+    0 0 15px rgba(52, 211, 153, 0.4),
+    0 0 30px rgba(52, 211, 153, 0.2),
+    0 0 45px rgba(52, 211, 153, 0.1);
+}
+
+.glow-orange {
+  box-shadow: 
+    0 0 15px rgba(251, 146, 60, 0.4),
+    0 0 30px rgba(251, 146, 60, 0.2),
+    0 0 45px rgba(251, 146, 60, 0.1);
 }
 
 .glow-text-purple {
-  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+  text-shadow: 
+    0 0 10px rgba(168, 85, 247, 0.6),
+    0 0 20px rgba(168, 85, 247, 0.4),
+    0 0 30px rgba(168, 85, 247, 0.2);
 }
 
 .glow-text-cyan {
-  text-shadow: 0 0 20px rgba(34, 211, 238, 0.5);
+  text-shadow: 
+    0 0 10px rgba(34, 211, 238, 0.6),
+    0 0 20px rgba(34, 211, 238, 0.4),
+    0 0 30px rgba(34, 211, 238, 0.2);
 }
 
-/* Gradient text */
+.glow-text-gradient {
+  background: linear-gradient(135deg, #a855f7 0%, #22d3ee 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.5));
+}
+
+/* ==================== GRADIENT TEXT ==================== */
 .gradient-text {
-  background: linear-gradient(135deg, #8b5cf6 0%, #22d3ee 50%, #f472b6 100%);
+  background: linear-gradient(135deg, #a855f7 0%, #22d3ee 50%, #f472b6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-/* Animated gradient background */
+.gradient-text-alt {
+  background: linear-gradient(90deg, #22d3ee 0%, #a855f7 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-warm {
+  background: linear-gradient(135deg, #f472b6 0%, #fbbf24 50%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-cool {
+  background: linear-gradient(135deg, #22d3ee 0%, #34d399 50%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ==================== ANIMATED GRADIENT BACKGROUND ==================== */
 .animated-gradient {
-  background: linear-gradient(-45deg, #1a0a2e, #0a1628, #0a1f1f, #1a0a2e);
+  background: linear-gradient(-45deg, #0a0514, #050a14, #0a1414, #140a14);
   background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
+  animation: gradientShift 20s ease infinite;
 }
 
 @keyframes gradientShift {
@@ -187,7 +259,7 @@
   100% { background-position: 0% 50%; }
 }
 
-/* Floating particles */
+/* ==================== FLOATING PARTICLES ==================== */
 .particles {
   position: fixed;
   top: 0;
@@ -201,79 +273,138 @@
 
 .particle {
   position: absolute;
-  width: 4px;
-  height: 4px;
-  background: rgba(139, 92, 246, 0.5);
   border-radius: 50%;
-  animation: float 20s infinite;
+  animation: floatUp 25s infinite linear;
 }
 
-@keyframes float {
-  0%, 100% {
-    transform: translateY(100vh) rotate(0deg);
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) translateX(0) rotate(0deg) scale(0);
     opacity: 0;
   }
   10% {
     opacity: 1;
+    transform: translateY(90vh) translateX(10px) rotate(72deg) scale(1);
   }
   90% {
     opacity: 1;
   }
   100% {
-    transform: translateY(-100vh) rotate(720deg);
+    transform: translateY(-10vh) translateX(-10px) rotate(360deg) scale(0.5);
     opacity: 0;
   }
 }
 
-/* Pulse animation */
+/* Particle variations */
+.particle-small {
+  width: 3px;
+  height: 3px;
+}
+
+.particle-medium {
+  width: 5px;
+  height: 5px;
+}
+
+.particle-large {
+  width: 8px;
+  height: 8px;
+  filter: blur(1px);
+}
+
+/* ==================== PULSE ANIMATIONS ==================== */
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
   }
   50% {
-    box-shadow: 0 0 40px rgba(139, 92, 246, 0.6), 0 0 60px rgba(34, 211, 238, 0.3);
+    box-shadow: 0 0 35px rgba(168, 85, 247, 0.5), 0 0 55px rgba(34, 211, 238, 0.3);
   }
 }
 
 .pulse-glow {
-  animation: pulse-glow 2s ease-in-out infinite;
+  animation: pulse-glow 3s ease-in-out infinite;
 }
 
-/* Typing animation */
-@keyframes typing {
-  from { width: 0 }
-  to { width: 100% }
-}
-
-@keyframes blink-caret {
-  from, to { border-color: transparent }
-  50% { border-color: #8b5cf6 }
-}
-
-/* Message bubble animation */
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
     opacity: 1;
-    transform: translateY(0);
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
   }
 }
 
-.message-bubble {
-  animation: slideIn 0.3s ease-out;
+.pulse-ring {
+  position: relative;
 }
 
-/* Button hover effects */
-.btn-glow:hover {
-  box-shadow: 0 0 25px rgba(139, 92, 246, 0.5), 0 0 50px rgba(139, 92, 246, 0.3);
-  transform: translateY(-2px);
+.pulse-ring::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid rgba(168, 85, 247, 0.5);
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+/* ==================== BUTTON EFFECTS ==================== */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
   transition: all 0.3s ease;
 }
 
-/* Tab indicator */
+.btn-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.btn-glow:hover::before {
+  transform: translateX(100%);
+}
+
+.btn-glow:hover {
+  box-shadow: 
+    0 0 20px rgba(168, 85, 247, 0.5),
+    0 0 40px rgba(168, 85, 247, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-cyber {
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+/* ==================== CARD HOVER EFFECTS ==================== */
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 
+    0 25px 50px rgba(168, 85, 247, 0.15),
+    0 0 30px rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+}
+
+.card-3d {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.card-3d:hover {
+  transform: rotateY(2deg) rotateX(-2deg);
+}
+
+/* ==================== TAB STYLES ==================== */
 .tab-active {
   position: relative;
 }
@@ -281,27 +412,25 @@
 .tab-active::after {
   content: '';
   position: absolute;
-  bottom: -2px;
+  bottom: -4px;
   left: 0;
   right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  height: 3px;
+  background: linear-gradient(90deg, #a855f7, #22d3ee);
   border-radius: 2px;
+  animation: tabSlide 0.3s ease-out;
 }
 
-/* Drop zone */
-.drop-zone {
-  border: 2px dashed rgba(139, 92, 246, 0.5);
-  transition: all 0.3s ease;
+@keyframes tabSlide {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
-.drop-zone:hover,
-.drop-zone.drag-over {
-  border-color: #8b5cf6;
-  background: rgba(139, 92, 246, 0.1);
-}
-
-/* Loading shimmer */
+/* ==================== LOADING ANIMATIONS ==================== */
 @keyframes shimmer {
   0% {
     background-position: -200% 0;
@@ -312,52 +441,116 @@
 }
 
 .shimmer {
-  background: linear-gradient(90deg, rgba(139, 92, 246, 0.1) 25%, rgba(139, 92, 246, 0.2) 50%, rgba(139, 92, 246, 0.1) 75%);
+  background: linear-gradient(
+    90deg,
+    rgba(168, 85, 247, 0.05) 25%,
+    rgba(168, 85, 247, 0.15) 50%,
+    rgba(168, 85, 247, 0.05) 75%
+  );
   background-size: 200% 100%;
-  animation: shimmer 1.5s infinite;
+  animation: shimmer 2s infinite;
 }
 
-/* Audio player custom styles */
-.audio-player {
-  background: rgba(139, 92, 246, 0.1);
-  border-radius: 12px;
-}
-
-audio::-webkit-media-controls-panel {
-  background: transparent;
-}
-
-/* Card hover effect */
-.card-hover {
-  transition: all 0.3s ease;
-}
-
-.card-hover:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
-}
-
-/* Image gallery */
-.gallery-item {
-  transition: all 0.3s ease;
-}
-
-.gallery-item:hover {
-  transform: scale(1.05);
-  z-index: 10;
-}
-
-/* Spin animation for loading */
 @keyframes spin-slow {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
 
 .spin-slow {
-  animation: spin-slow 2s linear infinite;
+  animation: spin-slow 3s linear infinite;
 }
 
-/* Fade in animation */
+@keyframes bounce-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.bounce-subtle {
+  animation: bounce-subtle 2s ease-in-out infinite;
+}
+
+/* ==================== MESSAGE BUBBLE ==================== */
+@keyframes messageSlide {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.message-bubble {
+  animation: messageSlide 0.3s ease-out;
+}
+
+/* ==================== TYPING INDICATOR ==================== */
+@keyframes typingDot {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  animation: typingDot 1.4s ease-in-out infinite;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* ==================== PROGRESS BAR ==================== */
+@keyframes progressPulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.progress-bar-animated {
+  animation: progressPulse 2s ease-in-out infinite;
+}
+
+/* ==================== GALLERY EFFECTS ==================== */
+.gallery-item {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  z-index: 10;
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.3);
+}
+
+/* ==================== DROP ZONE ==================== */
+.drop-zone {
+  border: 2px dashed rgba(168, 85, 247, 0.4);
+  transition: all 0.3s ease;
+}
+
+.drop-zone:hover,
+.drop-zone.drag-over {
+  border-color: #a855f7;
+  background: rgba(168, 85, 247, 0.1);
+  box-shadow: inset 0 0 30px rgba(168, 85, 247, 0.1);
+}
+
+/* ==================== FADE ANIMATIONS ==================== */
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -367,7 +560,37 @@ audio::-webkit-media-controls-panel {
   animation: fadeIn 0.5s ease-out;
 }
 
-/* Scale in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in-scale {
+  animation: fadeInScale 0.4s ease-out;
+}
+
+/* ==================== SCALE ANIMATIONS ==================== */
 @keyframes scaleIn {
   from {
     opacity: 0;
@@ -381,4 +604,340 @@ audio::-webkit-media-controls-panel {
 
 .scale-in {
   animation: scaleIn 0.3s ease-out;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  70% {
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.pop-in {
+  animation: popIn 0.4s ease-out;
+}
+
+/* ==================== WAVE ANIMATION ==================== */
+@keyframes wave {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.5);
+  }
+}
+
+.wave-bar {
+  animation: wave 1s ease-in-out infinite;
+}
+
+/* ==================== ORBIT ANIMATION ==================== */
+@keyframes orbit {
+  from {
+    transform: rotate(0deg) translateX(100px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(100px) rotate(-360deg);
+  }
+}
+
+.orbit {
+  animation: orbit 20s linear infinite;
+}
+
+/* ==================== CYBER GRID BACKGROUND ==================== */
+.cyber-grid {
+  background-image: 
+    linear-gradient(rgba(168, 85, 247, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 85, 247, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: gridMove 20s linear infinite;
+}
+
+@keyframes gridMove {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 50px 50px;
+  }
+}
+
+/* ==================== AUDIO WAVEFORM ==================== */
+.audio-waveform {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 40px;
+}
+
+.audio-waveform-bar {
+  width: 3px;
+  background: linear-gradient(180deg, #a855f7, #22d3ee);
+  border-radius: 2px;
+  animation: waveform 1s ease-in-out infinite;
+}
+
+@keyframes waveform {
+  0%, 100% {
+    height: 20%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+/* ==================== SLICK FERRARI-STYLE ==================== */
+.sleek-border {
+  position: relative;
+}
+
+.sleek-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.5), rgba(34, 211, 238, 0.5), rgba(244, 114, 182, 0.5));
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ==================== STEP INDICATOR ==================== */
+.step-active {
+  background: linear-gradient(135deg, #a855f7, #22d3ee);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+.step-completed {
+  background: linear-gradient(135deg, #34d399, #22d3ee);
+  box-shadow: 0 0 15px rgba(52, 211, 153, 0.4);
+}
+
+.step-pending {
+  background: rgba(168, 85, 247, 0.2);
+  border: 2px solid rgba(168, 85, 247, 0.3);
+}
+
+/* ==================== AGENT AVATAR ==================== */
+.agent-avatar {
+  position: relative;
+}
+
+.agent-avatar::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(from 0deg, #a855f7, #22d3ee, #f472b6, #a855f7);
+  animation: spin-slow 4s linear infinite;
+  z-index: -1;
+}
+
+/* ==================== FEATURE HIGHLIGHT ==================== */
+.feature-highlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-highlight::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    rgba(168, 85, 247, 0.1),
+    transparent,
+    rgba(34, 211, 238, 0.1),
+    transparent
+  );
+  animation: rotate 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ==================== NOTIFICATION BADGE ==================== */
+.notification-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #f472b6, #a855f7);
+  border-radius: 50%;
+  animation: pulse-badge 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+/* ==================== RIPPLE EFFECT ==================== */
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(168, 85, 247, 0.3) 0%, transparent 70%);
+  transform: scale(0);
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.ripple:active::after {
+  transform: scale(2);
+  opacity: 1;
+  transition: all 0s;
+}
+
+/* ==================== CONNECTION LINE ==================== */
+.connection-line {
+  position: relative;
+}
+
+.connection-line::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(168, 85, 247, 0.3), transparent);
+}
+
+/* ==================== DATA FLOW ==================== */
+@keyframes dataFlow {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.data-flow {
+  animation: dataFlow 2s linear infinite;
+}
+
+/* ==================== STATUS INDICATOR ==================== */
+.status-running {
+  width: 8px;
+  height: 8px;
+  background: #fbbf24;
+  border-radius: 50%;
+  animation: statusPulse 1.5s ease-in-out infinite;
+}
+
+.status-completed {
+  width: 8px;
+  height: 8px;
+  background: #34d399;
+  border-radius: 50%;
+}
+
+.status-error {
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border-radius: 50%;
+}
+
+@keyframes statusPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(251, 191, 36, 0);
+  }
+}
+
+/* ==================== VIDEO PLAYER ==================== */
+.video-container {
+  position: relative;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+  pointer-events: none;
+}
+
+/* ==================== PRESENTATION SLIDE ==================== */
+.slide-container {
+  background: linear-gradient(135deg, rgba(15, 15, 30, 0.9), rgba(25, 25, 50, 0.9));
+  border-radius: 12px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ==================== RESPONSIVE FIXES ==================== */
+@media (max-width: 768px) {
+  .glass-card {
+    backdrop-filter: blur(16px);
+  }
+  
+  .particles {
+    display: none;
+  }
+}
+
+/* ==================== SELECTION ==================== */
+::selection {
+  background: rgba(168, 85, 247, 0.3);
+  color: inherit;
+}
+
+/* ==================== FOCUS STATES ==================== */
+*:focus-visible {
+  outline: 2px solid rgba(168, 85, 247, 0.5);
+  outline-offset: 2px;
+}
+
+/* ==================== PRINT STYLES ==================== */
+@media print {
+  .particles,
+  .animated-gradient {
+    display: none;
+  }
 }
