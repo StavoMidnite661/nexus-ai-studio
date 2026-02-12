@@ -14,24 +14,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
+  title: "Nexus AI Studio - Multi-Modal AI Creative Studio",
+  description: "Experience the future of AI creativity. Chat with AI, generate stunning images, analyze visuals, synthesize speech, and search the web - all in one beautiful interface.",
+  keywords: ["Nexus AI", "AI Studio", "Image Generation", "Chat AI", "Text to Speech", "Web Search", "Image Analysis", "AI Creative Tools"],
+  authors: [{ name: "Nexus AI Team" }],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/nexus-logo.png",
   },
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Nexus AI Studio",
+    description: "Multi-Modal AI Creative Studio - Your creative AI powerhouse",
+    url: "https://nexus-ai.studio",
+    siteName: "Nexus AI Studio",
     type: "website",
+    images: ["/nexus-logo.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "Nexus AI Studio",
+    description: "Multi-Modal AI Creative Studio - Your creative AI powerhouse",
+    images: ["/nexus-logo.png"],
   },
 };
 
@@ -43,7 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
         <Toaster />
